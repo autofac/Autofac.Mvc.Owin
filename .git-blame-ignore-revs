@@ -9,3 +9,6 @@
 
 # Convert to file-scoped namespaces and .NET 6.
 eb145c7e3a70dc911d77dad28cbb9d70cd0a2cca
+
+# Rename and reorder tests to match the unit and specification test rules.
+71a9dad1d02bee57d3c78a8cefa01d5dadcad22d
