@@ -11,10 +11,10 @@ using OwinExtensions = Owin.AutofacMvcAppBuilderExtensions;
 
 namespace Autofac.Integration.Mvc.Owin.Test;
 
-public class AutofacMvcAppBuilderExtensionsFixture
+public class AutofacMvcAppBuilderExtensionsTests
 {
     [Fact]
-    public async Task UseAutofacMvcUpdatesHttpContextWithLifetimeScopeFromOwinContext()
+    public async Task UseAutofacMvc_LifetimeScopeInOwinContext()
     {
         var builder = new ContainerBuilder();
         builder.RegisterType<TestMiddleware>();
